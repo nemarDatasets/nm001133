@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
+  "description": "Raw EEG recordings (BioSemi, 2048 Hz) from 25 participants performing an abstract reasoning task based on visual analogy problem-solving, with accompanying eye-tracking and behavioral data in the original release. The dataset supports research into how closely large language model representations align with human neural responses during abstract pattern completion. This BIDS conversion is signal-identical to the upstream figshare deposit.",
+  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz while participants solved visual analogy problems (abstract pattern completion task). The upstream release also includes eye-tracking and behavioral data. BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "C.O.M. Pinier": {
       "orcid": "0000-0003-3530-6272",
@@ -23,6 +28,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "abstract reasoning"
+    },
+    {
+      "term": "large language models"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "visual analogy"
+    },
+    {
+      "term": "neurocognition"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21942/uva.29573534.v5",
@@ -40,52 +65,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "59.67 GB (109 files)"
   ],
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset provides raw EEG recordings (BioSemi BDF, 2048 Hz) from 25 participants performing an abstract reasoning task based on visual analogy problem-solving. It was collected to examine how representations in large language models align with human neural responses during abstract pattern completion. The BIDS conversion contains 108 recordings across 5 session labels, with about 39.6 hours of data.",
-  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz while participants completed a visual analogy abstract pattern completion task (abspattcomp). The original release also included eye-tracking and behavioral data. The BIDS conversion copies the BDF files unmodified apart from anonymised header fields.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "abstract reasoning"
-    },
-    {
-      "term": "large language models"
-    },
-    {
-      "term": "visual analogy"
-    },
-    {
-      "term": "pattern completion"
-    },
-    {
-      "term": "neurocognition"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Thinking",
-      "subject_scheme": "MeSH"
-    }
-  ],
-  "source_hash": "3afe559ab3b1aae3fea44ca7ae23fb3bb3d37c46e60015553564ea6ac49bbee1"
+  "source_hash": "c8098c97ae051161cd1cffde2a1dbeeb035cdd72965a83678254a00ee93b5a46"
 }
