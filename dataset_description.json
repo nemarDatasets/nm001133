@@ -20,5 +20,6 @@
     "Ethics Review Board (FMG-UvA), University of Amsterdam, The Netherlands, approved 19-06-2024"
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001133"
 }
