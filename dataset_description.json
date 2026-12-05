@@ -1,0 +1,24 @@
+{
+  "Name": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "C.O.M. Pinier",
+    "Michael Nunez"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.21942/uva.29573534.v5",
+      "URL": "https://uvaauas.figshare.com/articles/dataset/Raw_Data/29573534/5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://uvaauas.figshare.com/articles/dataset/Raw_Data/29573534/5"
+  ],
+  "EthicsApprovals": [
+    "Ethics Review Board (FMG-UvA), University of Amsterdam, The Netherlands, approved 19-06-2024"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
