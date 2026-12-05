@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "C.O.M. Pinier": {
+      "orcid": "0000-0003-3530-6272",
+      "affiliations": [
+        {
+          "name": "University of Amsterdam",
+          "identifier": "https://ror.org/04dkp9463",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Michael Nunez": {
+      "orcid": "0000-0002-9965-6282",
+      "affiliations": [
+        {
+          "name": "University of Amsterdam",
+          "identifier": "https://ror.org/04dkp9463",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21942/uva.29573534.v5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "59.67 GB (109 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset provides raw EEG recordings (BioSemi BDF, 2048 Hz) from 25 participants performing an abstract reasoning task based on visual analogy problem-solving. It was collected to examine how representations in large language models align with human neural responses during abstract pattern completion. The BIDS conversion contains 108 recordings across 5 session labels, with about 39.6 hours of data.",
+  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz while participants completed a visual analogy abstract pattern completion task (abspattcomp). The original release also included eye-tracking and behavioral data. The BIDS conversion copies the BDF files unmodified apart from anonymised header fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "abstract reasoning"
+    },
+    {
+      "term": "large language models"
+    },
+    {
+      "term": "visual analogy"
+    },
+    {
+      "term": "pattern completion"
+    },
+    {
+      "term": "neurocognition"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Thinking",
+      "subject_scheme": "MeSH"
+    }
+  ],
+  "source_hash": "3afe559ab3b1aae3fea44ca7ae23fb3bb3d37c46e60015553564ea6ac49bbee1"
+}
